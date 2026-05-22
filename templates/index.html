@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Colombia Comparte</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<!-- ===== CARRUSEL ===== -->
+<div class="carousel">
+
+<div class="slide active">
+<h1>Emprendimiento como motor de vida</h1>
+<p>Creamos oportunidades reales para que personas y familias vuelvan a ser productivas.</p>
+<p><b>EDIFICA: el programa de emprendimiento que transforma sueños en negocios sostenibles.</b></p>
+<a class="btn" href="https://colombiacomparte.com/programa-edifica/">Quiero emprender</a>
+</div>
+
+<div class="slide">
+<h1>Transformamos personas para transformar empresas</h1>
+<p>Acompañamos a las organizaciones fortaleciendo cultura, liderazgo y productividad humana.</p>
+<a class="btn" href="mailto:Eduardodelcastillo@colombiacomparte.com">Quiero más información</a>
+</div>
+
+<div class="slide">
+<h1>10 años transformando vidas</h1>
+<p>Más de 1.200 familias en Colombia han vuelto a levantarse.</p>
+<a class="btn" href="#historia">Conoce nuestra historia</a>
+</div>
+
+<!-- BOTONES -->
+<button class="prev" onclick="cambiarSlide(-1)">❮</button>
+<button class="next" onclick="cambiarSlide(1)">❯</button>
+
+</div>
+
+<!-- ===== SECCIÓN 2 ===== -->
+<section>
+<h2>A QUIÉNES ACOMPAÑAMOS</h2>
+
+<div class="card">
+<h3>Familias en reconstrucción económica</h3>
+<p>Apoyamos la pobreza oculta brindando oportunidades reales para reconstruir su futuro.</p>
+</div>
+
+<div class="card">
+<h3>Emprendedores</h3>
+<p>Mentoría, estrategia, finanzas y crecimiento personal con EDIFICA.</p>
+</div>
+
+<div class="card">
+<h3>Empresas</h3>
+<p>Fortalecemos cultura, liderazgo y productividad humana.</p>
+</div>
+
+</section>
+
+<!-- ===== SECCIÓN 3 ===== -->
+<section>
+<h2>LO QUE HACEMOS</h2>
+
+<div class="card">
+<h3>EDIFICA</h3>
+<p>Programa de emprendimiento que transforma vidas.</p>
+</div>
+
+<div class="card">
+<h3>TOP SPEAKERS</h3>
+<p>Experiencias que fortalecen cultura y liderazgo.</p>
+</div>
+
+<div class="card">
+<h3>NODUS</h3>
+<p>Liderazgo con mentalidad emprendedora.</p>
+</div>
+
+</section>
+
+<!-- ===== HISTORIA ===== -->
+<section id="historia">
+<h2>NUESTRA HISTORIA</h2>
+<p>
+Colombia Comparte nació de una historia real de pérdida, fe y reconstrucción.
+Durante 10 años ha acompañado a miles de personas a reconstruir su vida.
+</p>
+</section>
+
+<!-- SCRIPT -->
+<script>
+let slideIndex = 0;
+const slides = document.querySelectorAll(".slide");
+
+function mostrarSlide(index) {
+    slides.forEach(slide => slide.classList.remove("active"));
+    slides[index].classList.add("active");
+}
+
+function cambiarSlide(n) {
+    slideIndex += n;
+
+    if (slideIndex >= slides.length) slideIndex = 0;
+    if (slideIndex < 0) slideIndex = slides.length - 1;
+
+    mostrarSlide(slideIndex);
+}
+
+// AUTOMÁTICO
+setInterval(() => {
+    cambiarSlide(1);
+}, 3000);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+}
+
+.carousel {
+    height: 90vh;
+    position: relative; /* 👈 necesario para botones */
+}
+
+.slide {
+    display: none;
+    padding: 60px;
+    color: white;
+}
+
+.slide.active {
+    display: block;
+}
+
+.slide:nth-child(1) { background: #ba9075; }
+.slide:nth-child(2) { background: #5782a8; }
+.slide:nth-child(3) { background: #59b07c; }
+
+.btn {
+    background: #432201;
+    color: rgb(255, 255, 255);
+    padding: 10px;
+    text-decoration: none;
+}
+
+section {
+    padding: 40px;
+}
+
+.card {
+    background: #f2cbcb;
+    margin: 10px 0;
+    padding: 20px;
+}
+
+/* ===== BOTONES DEL CARRUSEL ===== */
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(251, 243, 243, 0.945);
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 20px;
+    z-index: 10;
+}
+
+.prev {
+    left: 15px;
+}
+
+.next {
+    right: 15px;
+}
+
+.prev:hover, .next:hover {
+    background: rgb(250, 249, 249);
+}

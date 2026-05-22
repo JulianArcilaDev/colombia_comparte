@@ -1,0 +1,10 @@
+# Este codigo va en powershell
+pip3 install flask
+
+# Este va en python 
+python3 -m pip install flask
+
+# Ejecutarlo
+python3 app.py
+
+# http://127.0.0.1:5000/ -> este es el navegador 
