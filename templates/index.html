@@ -1,116 +1,334 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-<meta charset="UTF-8">
-<title>Colombia Comparte</title>
-<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Colombia Comparte – Organización social que transforma vidas a través del emprendimiento, liderazgo y bienestar. Programa EDIFICA, TOP SPEAKERS y NODUS.">
+  <title>Colombia Comparte – Transformando Vidas</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
 </head>
 
 <body>
 
-<!-- ===== CARRUSEL ===== -->
-<div class="carousel">
+  <!-- ===== CARRUSEL ===== -->
+  <div class="carousel">
 
-<div class="slide active">
-<h1>Emprendimiento como motor de vida</h1>
-<p>Creamos oportunidades reales para que personas y familias vuelvan a ser productivas.</p>
-<p><b>EDIFICA: el programa de emprendimiento que transforma sueños en negocios sostenibles.</b></p>
-<a class="btn" href="https://colombiacomparte.com/programa-edifica/">Quiero emprender</a>
-</div>
+    <div class="slide active">
+      <h1>Creamos oportunidades reales para que personas y familias vuelvan a ser productivas.</h1>
+      <p><b>EDIFICA: el programa de emprendimiento que transforma sueños en negocios sostenibles.</b></p>
+      <a class="btn" href="https://colombiacomparte.com/programa-edifica/">👉 Quiero emprender</a>
+    </div>
 
-<div class="slide">
-<h1>Transformamos personas para transformar empresas</h1>
-<p>Acompañamos a las organizaciones fortaleciendo cultura, liderazgo y productividad humana.</p>
-<a class="btn" href="mailto:Eduardodelcastillo@colombiacomparte.com">Quiero más información</a>
-</div>
+    <div class="slide">
+      <h1>Transformamos personas para transformar empresas.</h1>
+      <p>Acompañamos a las organizaciones fortaleciendo cultura, liderazgo y productividad humana.</p>
+      <a class="btn" href="mailto:Eduardodelcastillo@colombiacomparte.com">👉 Quiero más información</a>
+    </div>
 
-<div class="slide">
-<h1>10 años transformando vidas</h1>
-<p>Más de 1.200 familias en Colombia han vuelto a levantarse.</p>
-<a class="btn" href="#historia">Conoce nuestra historia</a>
-</div>
+    <div class="slide">
+      <h1>Una década reconstruyendo propósito, productividad y esperanza.</h1>
+      <p>Más de 1.200 familias en Colombia han vuelto a levantarse gracias a un propósito que transforma desde el ser.
+      </p>
+      <a class="btn" href="#historia">👉 Conoce nuestra historia</a>
+    </div>
 
-<!-- BOTONES -->
-<button class="prev" onclick="cambiarSlide(-1)">❮</button>
-<button class="next" onclick="cambiarSlide(1)">❯</button>
+    <button class="prev" onclick="cambiarSlide(-1)" aria-label="Anterior">❮</button>
+    <button class="next" onclick="cambiarSlide(1)" aria-label="Siguiente">❯</button>
 
-</div>
+    <div class="slide-dots">
+      <span class="dot active" onclick="irASlide(0)"></span>
+      <span class="dot" onclick="irASlide(1)"></span>
+      <span class="dot" onclick="irASlide(2)"></span>
+    </div>
 
-<!-- ===== SECCIÓN 2 ===== -->
-<section>
-<h2>A QUIÉNES ACOMPAÑAMOS</h2>
+  </div>
 
-<div class="card">
-<h3>Familias en reconstrucción económica</h3>
-<p>Apoyamos la pobreza oculta brindando oportunidades reales para reconstruir su futuro.</p>
-</div>
+  <!-- ===== SECCIÓN 2 ===== -->
+  <section>
+    <h2>A QUIÉNES ACOMPAÑAMOS</h2>
 
-<div class="card">
-<h3>Emprendedores</h3>
-<p>Mentoría, estrategia, finanzas y crecimiento personal con EDIFICA.</p>
-</div>
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-icon">👨‍👩‍👧</div>
+        <h3>Familias en reconstrucción económica</h3>
+        <p>Brindamos una oportunidad real para levantarse, recuperar su productividad y reconstruir su futuro desde el
+          emprendimiento.</p>
+        <a class="btn" href="https://colombiacomparte.com/programa-edifica/">Ver más</a>
+      </div>
 
-<div class="card">
-<h3>Empresas</h3>
-<p>Fortalecemos cultura, liderazgo y productividad humana.</p>
-</div>
+      <div class="card">
+        <div class="card-icon">🚀</div>
+        <h3>Emprendedores</h3>
+        <p>Mentoría, estrategia, finanzas, marketing y acompañamiento real y humano con EDIFICA.</p>
+        <a class="btn" href="https://colombiacomparte.com/programa-edifica/">Quiero emprender</a>
+      </div>
 
-</section>
+      <div class="card">
+        <div class="card-icon">🏢</div>
+        <h3>Empresas</h3>
+        <p>Fortalecemos cultura, liderazgo, bienestar y productividad humana.</p>
+        <a class="btn" href="mailto:Eduardodelcastillo@colombiacomparte.com">Más información</a>
+      </div>
+    </div>
+  </section>
 
-<!-- ===== SECCIÓN 3 ===== -->
-<section>
-<h2>LO QUE HACEMOS</h2>
+  <!-- ===== EMPRESAS ===== -->
+  <section class="section-dark">
+    <h2>Empresas comprometidas con su gente</h2>
+    <p class="section-subtitle">La productividad no se exige. Se diseña.</p>
 
-<div class="card">
-<h3>EDIFICA</h3>
-<p>Programa de emprendimiento que transforma vidas.</p>
-</div>
+    <div class="cards-grid">
+      <div class="card card-dark">
+        <div class="card-icon">🔸</div>
+        <h3>NODUS</h3>
+        <p>Liderazgo con pensamiento emprendedor que construye equipos y resultados.</p>
+      </div>
+      <div class="card card-dark">
+        <div class="card-icon">🔸</div>
+        <h3>EDIFICA</h3>
+        <p>Entornos productivos que generan estabilidad y foco.</p>
+      </div>
+      <div class="card card-dark">
+        <div class="card-icon">🔸</div>
+        <h3>TOP SPEAKERS</h3>
+        <p>Experiencias que conectan, inspiran y fortalecen cultura.</p>
+      </div>
+    </div>
 
-<div class="card">
-<h3>TOP SPEAKERS</h3>
-<p>Experiencias que fortalecen cultura y liderazgo.</p>
-</div>
+    <a class="btn btn-outline" href="mailto:Eduardodelcastillo@colombiacomparte.com">Hablemos</a>
+  </section>
 
-<div class="card">
-<h3>NODUS</h3>
-<p>Liderazgo con mentalidad emprendedora.</p>
-</div>
+  <!-- ===== SECCIÓN 3 ===== -->
+  <section>
+    <h2>LO QUE HACEMOS</h2>
 
-</section>
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-icon">🏗️</div>
+        <h3>EDIFICA</h3>
+        <p>Programa de Altos Estudios en Emprendimiento que transforma vidas.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🎤</div>
+        <h3>TOP SPEAKERS</h3>
+        <p>Experiencias que fortalecen liderazgo, bienestar y cultura organizacional.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🧭</div>
+        <h3>NODUS</h3>
+        <p>Liderazgo con mentalidad emprendedora y enfoque en resultados.</p>
+      </div>
+    </div>
+  </section>
 
-<!-- ===== HISTORIA ===== -->
-<section id="historia">
-<h2>NUESTRA HISTORIA</h2>
-<p>
-Colombia Comparte nació de una historia real de pérdida, fe y reconstrucción.
-Durante 10 años ha acompañado a miles de personas a reconstruir su vida.
-</p>
-</section>
+  <!-- ===== HISTORIA ===== -->
+  <section id="historia" class="section-story">
+    <h2>NUESTRA HISTORIA</h2>
+    <p>
+      Colombia Comparte nació de una historia real de pérdida, fe y reconstrucción.
+      Sus cofundadores, Carolina Ruiz Herrera y Eduardo Del Castillo, vivieron en carne propia
+      lo que significa perderlo todo y aún así levantarse. Durante 10 años ha acompañado
+      a miles de personas a reencontrar su propósito productivo.
+    </p>
+  </section>
 
-<!-- SCRIPT -->
-<script>
-let slideIndex = 0;
-const slides = document.querySelectorAll(".slide");
+  <!-- ===== IMPACTO ===== -->
+  <section>
+    <h2>NUESTRO IMPACTO</h2>
+    <div class="stats-grid">
+      <div class="stat">
+        <span class="stat-number">1.200+</span>
+        <span class="stat-label">familias impactadas</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number">70+</span>
+        <span class="stat-label">empresas</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number">65+</span>
+        <span class="stat-label">mentores</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number">10</span>
+        <span class="stat-label">años transformando vidas</span>
+      </div>
+    </div>
+    <a class="btn" href="https://www.youtube.com/@colombiacomparte">Ver casos reales</a>
+  </section>
 
-function mostrarSlide(index) {
-    slides.forEach(slide => slide.classList.remove("active"));
-    slides[index].classList.add("active");
-}
+  <!-- ===== NOTICIAS ===== -->
+  <section class="section-dark">
+    <h2>NUESTRAS ACCIONES</h2>
+    <ul class="actions-list">
+      <li>🌎 <strong>Ecuador (Ecuasal)</strong> – Acompañamiento en procesos de transición familiar a través del
+        emprendimiento</li>
+      <li>🎓 <strong>Colegios</strong> – Formación en mentalidad emprendedora en jóvenes</li>
+      <li>🤝 <strong>Empresas aliadas</strong> – Talleres, conferencias, procesos de bienestar y liderazgo</li>
+    </ul>
+  </section>
 
-function cambiarSlide(n) {
-    slideIndex += n;
+  <!-- ===== SOBRE NOSOTROS ===== -->
+  <section>
+    <h2>QUIÉNES SOMOS</h2>
+    <p>
+      Somos una comunidad de mentores, coaches y conferencistas que creen en el poder del propósito,
+      la empatía y el servicio. Cada miembro aporta su conocimiento para acompañar a emprendedores,
+      familias y empresas en su proceso de transformación.
+    </p>
+    <a class="btn" href="https://colombiacomparte.com">Ver equipo</a>
+  </section>
 
-    if (slideIndex >= slides.length) slideIndex = 0;
-    if (slideIndex < 0) slideIndex = slides.length - 1;
+  <!-- ===== SCRIPT CARRUSEL ===== -->
+  <script>
+    let slideIndex = 0;
+    const slides = document.querySelectorAll(".slide");
+    const dots = document.querySelectorAll(".dot");
 
-    mostrarSlide(slideIndex);
-}
+    function mostrarSlide(index) {
+      slides.forEach(s => s.classList.remove("active"));
+      dots.forEach(d => d.classList.remove("active"));
+      slides[index].classList.add("active");
+      dots[index].classList.add("active");
+    }
 
-// AUTOMÁTICO
-setInterval(() => {
-    cambiarSlide(1);
-}, 3000);
-</script>
+    function cambiarSlide(n) {
+      slideIndex = (slideIndex + n + slides.length) % slides.length;
+      mostrarSlide(slideIndex);
+    }
+
+    function irASlide(n) {
+      slideIndex = n;
+      mostrarSlide(slideIndex);
+    }
+
+    setInterval(() => cambiarSlide(1), 4000);
+  </script>
+
+  <!-- ===== BOTÓN FLOTANTE CHAT ===== -->
+  <div id="chat-toggle" onclick="toggleChat()" title="Habla con nuestro asistente">
+    <span id="chat-toggle-icon">💬</span>
+  </div>
+
+  <!-- ===== VENTANA DEL CHAT ===== -->
+  <div id="chat-container" role="dialog" aria-label="Chat Colombia Comparte">
+    <div id="chat-header">
+      <span>🤝 Colombia Comparte</span>
+      <button id="chat-close" onclick="toggleChat()" aria-label="Cerrar chat">✕</button>
+    </div>
+
+    <div id="chat-box" role="log" aria-live="polite"></div>
+
+    <div id="chat-input">
+      <input type="text" id="user-input" placeholder="Escribe tu pregunta..." autocomplete="off"
+        aria-label="Escribe tu mensaje">
+      <button id="send-btn" onclick="sendMessage()" aria-label="Enviar mensaje">➤</button>
+    </div>
+  </div>
+
+  <!-- ===== SCRIPT DEL CHAT ===== -->
+  <script>
+    let chatOpen = false;
+
+    function toggleChat() {
+      const chat = document.getElementById("chat-container");
+      const icon = document.getElementById("chat-toggle-icon");
+      chatOpen = !chatOpen;
+      chat.style.display = chatOpen ? "flex" : "none";
+      icon.textContent = chatOpen ? "✕" : "💬";
+
+      if (chatOpen && document.getElementById("chat-box").innerHTML === "") {
+        appendBotMessage("¡Hola! 👋 Soy el asistente de <strong>Colombia Comparte</strong>. Puedes preguntarme sobre nuestros programas EDIFICA, TOP SPEAKERS, NODUS, nuestra historia o cómo podemos ayudarte.");
+      }
+    }
+
+    function appendUserMessage(text) {
+      const chatBox = document.getElementById("chat-box");
+      const div = document.createElement("div");
+      div.className = "user-msg";
+      div.innerHTML = `<span>${escapeHtml(text)}</span>`;
+      chatBox.appendChild(div);
+      chatBox.scrollTop = chatBox.scrollHeight;
+    }
+
+    function appendBotMessage(html) {
+      const chatBox = document.getElementById("chat-box");
+      const div = document.createElement("div");
+      div.className = "bot-msg";
+      div.innerHTML = `<span>${html}</span>`;
+      chatBox.appendChild(div);
+      chatBox.scrollTop = chatBox.scrollHeight;
+    }
+
+    function showTyping() {
+      const chatBox = document.getElementById("chat-box");
+      const div = document.createElement("div");
+      div.className = "bot-msg";
+      div.id = "typing-indicator";
+      div.innerHTML = `<span class="typing"><span></span><span></span><span></span></span>`;
+      chatBox.appendChild(div);
+      chatBox.scrollTop = chatBox.scrollHeight;
+    }
+
+    function removeTyping() {
+      const el = document.getElementById("typing-indicator");
+      if (el) el.remove();
+    }
+
+    function escapeHtml(text) {
+      const div = document.createElement("div");
+      div.appendChild(document.createTextNode(text));
+      return div.innerHTML;
+    }
+
+    async function sendMessage() {
+      const input = document.getElementById("user-input");
+      const message = input.value.trim();
+      if (!message) return;
+
+      const sendBtn = document.getElementById("send-btn");
+      input.value = "";
+      sendBtn.disabled = true;
+
+      appendUserMessage(message);
+      showTyping();
+
+      try {
+        const response = await fetch("/chat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ message }),
+        });
+
+        removeTyping();
+
+        if (!response.ok) throw new Error("Error del servidor");
+        const data = await response.json();
+        appendBotMessage(escapeHtml(data.response));
+
+      } catch (error) {
+        removeTyping();
+        appendBotMessage("Lo siento, ocurrió un error. Por favor intenta de nuevo.");
+      } finally {
+        sendBtn.disabled = false;
+        input.focus();
+      }
+    }
+
+    // Enviar con Enter
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("user-input").addEventListener("keydown", (e) => {
+        if (e.key === "Enter" && !e.shiftKey) {
+          e.preventDefault();
+          sendMessage();
+        }
+      });
+    });
+  </script>
 
 </body>
+
 </html>
