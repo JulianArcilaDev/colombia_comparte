@@ -11,7 +11,7 @@ index = faiss.read_index("rag/index.faiss")
 with open("rag/docs.pkl", "rb") as f:
     documents = pickle.load(f)
 
-def retrieve_context(query, k=3, threshold=0.40):
+def retrieve_context(query, k=3, threshold=0.20):
     """
     Recupera los k fragmentos más relevantes para el query usando similitud del coseno.
 
