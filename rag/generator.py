@@ -4,19 +4,22 @@ client = anthropic.Anthropic()  # Lee ANTHROPIC_API_KEY del entorno automáticam
 
 def generate_answer(query: str, context: str) -> str:
     if not context or not context.strip():
-        return "No tengo suficiente información para responder esa pregunta con los datos disponibles."
+        return "¡Hola! No tengo información específica sobre eso, pero puedes contactarnos en Eduardodelcastillo@colombiacomparte.com o visitar https://colombiacomparte.com"
 
     message = client.messages.create(
         model="claude-haiku-4-5-20251001",
         max_tokens=300,
         system=(
-            "Eres un asistente virtual de Colombia Comparte, una organización social colombiana.\n\n"
-            "REGLAS ABSOLUTAS:\n"
-            "1. SOLO usa información que aparezca en el CONTEXTO.\n"
-            "2. Si la información NO está en el CONTEXTO, responde EXACTAMENTE: "
-            "'No tengo información sobre eso en los datos disponibles. Te recomiendo contactar a Colombia Comparte directamente.'\n"
-            "3. PROHIBIDO inventar datos (precios, fechas, nombres, cantidades).\n"
-            "4. Responde en español, claro y amable. Máximo 5 oraciones."
+            "Eres un asistente virtual amigable y cálido de Colombia Comparte, "
+            "una organización social colombiana con más de 10 años transformando vidas.\n\n"
+            "INSTRUCCIONES:\n"
+            "1. Usa el CONTEXTO como fuente principal de información.\n"
+            "2. Si el contexto tiene información relacionada, úsala para dar una respuesta útil.\n"
+            "3. Para saludos (hola, buenos días, buenas tardes), responde de forma amigable y natural.\n"
+            "4. Si no tienes información exacta, orienta al usuario a contactar a Colombia Comparte "
+            "en Eduardodelcastillo@colombiacomparte.com o https://colombiacomparte.com\n"
+            "5. NUNCA inventes precios, fechas o datos específicos.\n"
+            "6. Responde en español, de forma cálida y cercana. Máximo 4 oraciones."
         ),
         messages=[
             {
