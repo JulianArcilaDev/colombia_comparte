@@ -124,6 +124,51 @@ documents = [
     La organización impulsa emprendimiento con propósito, bienestar empresarial,
     cultura organizacional, liderazgo humano y productividad sostenible.""",
 
+    # ── CHUNK 12: Saludos y presentación del chatbot ──────────────────
+    """Hola, buenos días, buenas tardes, buenas noches.
+    Soy el asistente virtual de Colombia Comparte.
+    Estoy aquí para ayudarte con información sobre nuestros programas,
+    servicios, contacto y todo lo relacionado con Colombia Comparte.
+    Puedes preguntarme lo que necesites.""",
+
+    # ── CHUNK 13: Quién es el chatbot / qué es esto ───────────────────
+    """Soy un asistente virtual creado por Colombia Comparte para responder
+    tus preguntas sobre la organización, sus programas EDIFICA, TOP SPEAKERS y NODUS,
+    su historia, su equipo y cómo puedes participar o contactarlos.
+    No soy un humano, soy una herramienta de ayuda disponible en el sitio web.""",
+
+    # ── CHUNK 14: Contacto y canales oficiales ────────────────────────
+    """Para contactar a Colombia Comparte puedes escribir al correo:
+    Eduardodelcastillo@colombiacomparte.com
+    El sitio web oficial es: https://colombiacomparte.com
+    El canal de YouTube es: https://www.youtube.com/@colombiacomparte
+    También puedes comunicarte por redes sociales o WhatsApp a través
+    de los canales oficiales publicados en el sitio web.""",
+
+    # ── CHUNK 15: Costos y convocatorias ─────────────────────────────
+    """La información sobre costos, tarifas y convocatorias de los programas
+    de Colombia Comparte depende de cada programa y del momento en que se ofrezca.
+    Para conocer precios actualizados o fechas de próximas convocatorias,
+    se recomienda contactar directamente a Colombia Comparte por correo o redes sociales.
+    Correo: Eduardodelcastillo@colombiacomparte.com
+    Sitio web: https://colombiacomparte.com""",
+
+    # ── CHUNK 16: A quién van dirigidos los programas ─────────────────
+    """Los programas de Colombia Comparte están dirigidos a personas de todas las edades
+    que quieran crecer personal y profesionalmente.
+    EDIFICA está dirigido a familias de colaboradores, emprendedores, personas en transición
+    laboral, prepensionados y outplacement.
+    TOP SPEAKERS está dirigido a empresas que quieren fortalecer su cultura organizacional.
+    NODUS está dirigido a líderes empresariales con mentalidad emprendedora.
+    No es necesario tener experiencia previa para participar.""",
+
+    # ── CHUNK 17: Agradecimientos y despedidas ────────────────────────
+    """Gracias por comunicarte con Colombia Comparte.
+    Ha sido un placer ayudarte. Si tienes más preguntas no dudes en escribir.
+    Estamos aquí para acompañarte en tu proceso de crecimiento y transformación.
+    Recuerda que puedes contactarnos en: Eduardodelcastillo@colombiacomparte.com
+    o visitar: https://colombiacomparte.com""",
+
 ]
 
 # ── Modelo de embeddings ──────────────────────────────────────────────
